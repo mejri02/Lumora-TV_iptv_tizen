@@ -2,13 +2,15 @@
 
 <img src="screenshots/icon.png" width="120" alt="Lumora TV">
 
-# Lumora TV
+# 🕷️ Lumora TV
 
-**A fast, remote-friendly IPTV player for Samsung Smart TVs (Tizen).**
+**Your channels, your movies, your series — on the big screen, driven by the remote in your hand.**
+
+A fast, remote-friendly IPTV player for Samsung Smart TVs (Tizen).
 Bring your own M3U playlist, Xtream Codes account or Stalker portal — Lumora handles the rest.
 
 ![Platform](https://img.shields.io/badge/platform-Samsung%20Tizen%205.0%2B-1428A0)
-![Version](https://img.shields.io/badge/version-4.9.17-8b5cf6)
+![Version](https://img.shields.io/badge/version-5.1.6-8b5cf6)
 ![License](https://img.shields.io/badge/license-MIT-22c55e)
 ![Languages](https://img.shields.io/badge/languages-English%20%7C%20Arabic-22d3ee)
 
@@ -18,7 +20,16 @@ Bring your own M3U playlist, Xtream Codes account or Stalker portal — Lumora h
 
 </div>
 
-> **Disclaimer:** Lumora TV is only a player. It ships with no channels, playlists or content, and you are responsible for the sources you add and for having the right to watch them.
+> **Player only.** Lumora TV ships with no channels, playlists or content.
+> You add your own sources, and you are responsible for them and for having the right to watch them.
+
+---
+
+## Why Lumora
+
+- **Remote-first.** Everything is built for ▲ ▼ ◀ ▶ + OK. No mouse, no keyboard, no typing long URLs on a remote — pair your phone once and send sources from it instead.
+- **Your sources, your way.** M3U, Xtream Codes and Stalker portals, several at a time, switched in seconds. The app remembers the stream format that works for each channel.
+- **Made for the living room.** Big text, clear focus, Arabic with a full right-to-left layout, and 14 themes — from Spider-Man to Solo Leveling — so the TV feels like yours.
 
 ---
 
@@ -30,48 +41,61 @@ Bring your own M3U playlist, Xtream Codes account or Stalker portal — Lumora h
 | **Sources** — all your playlists and accounts in one place | **Main menu** — Live TV, Movies, Series, Favorites, Continue |
 | ![Channels](screenshots/06-channels.jpg) | ![Live preview](screenshots/07-live-preview.jpg) |
 | **Channels** — categories, counts and instant search | **Live preview** — press OK once to preview, again for full screen |
-| ![Fullscreen](screenshots/08-fullscreen.jpg) | ![Overlay](screenshots/09-channel-overlay.jpg) |
+| ![Fullscreen](screenshots/08-fullscreen.jpg) | ![Channel overlay](screenshots/09-channel-overlay.jpg) |
 | **Full screen** playback | **Channel overlay** while watching |
 | ![Add M3U](screenshots/03-add-source-m3u.jpg) | ![Add Xtream](screenshots/04-add-source-xtream.jpg) |
 | **Add source** — M3U playlist | **Add source** — Xtream Codes |
-| ![Settings](screenshots/10-settings.jpg) | ![Link phone](screenshots/01-link-phone.jpg) |
-| **Settings** | **Link a phone** — pair by QR code or code |
-| ![Arabic](screenshots/11-arabic-rtl.jpg) | ![Arabic menu](screenshots/12-arabic-menu.jpg) |
-| **Arabic** with full right-to-left layout | **Arabic** main menu |
-
-### What's new in the interface (v4.9.17)
-
-| | |
-|---|---|
-| ![Splash](screenshots/30-splash.jpg) | ![Loading](screenshots/31-movies-loading.jpg) |
-| **Splash** with the new "Developed by" credit | **Loading banner** — spinner, seconds counter and progress bar while a big library downloads |
-| ![Movies](screenshots/32-movies-grid.jpg) | ![Episodes](screenshots/37-episodes.jpg) |
-| **Movies** — posters, ratings, details panel and a green **✓ watched** badge | **Series** — seasons, episodes and ✓ on episodes you finished |
+| ![Link phone](screenshots/01-link-phone.jpg) | ![Arabic](screenshots/11-arabic-rtl.jpg) |
+| **Link a phone** — pair by QR code or code | **Arabic** with full right-to-left layout |
+| ![Arabic menu](screenshots/12-arabic-menu.jpg) | ![Splash](screenshots/30-splash.jpg) |
+| **Arabic** main menu | **Splash** with the animated logo |
+| ![Loading](screenshots/31-movies-loading.jpg) | ![Movies](screenshots/32-movies-grid.jpg) |
+| **Loading banner** — spinner, seconds counter and progress bar while a big library downloads | **Movies** — posters, ratings, details panel and a green **✓ watched** badge |
 | ![Paused](screenshots/33-player-paused.jpg) | ![Seek](screenshots/34-seek-flash.jpg) |
-| **Pause indicator** — big icon, time and "Press OK to resume", so a pause never looks like a freeze | **Seek flash** — shows +10s / −10s and the new position |
-| ![Quick menu](screenshots/35-quick-menu.jpg) | ![Next episode](screenshots/38-next-episode.jpg) |
-| **Quick menu** — speed, picture size, sleep timer, audio/subtitles, "No sound? Try another player" | **Up next** card with countdown — OK to play now, any other key to cancel |
-| ![Error](screenshots/36-error-retry.jpg) | ![Storage](screenshots/39-settings-storage.jpg) |
-| **Clear errors** with a retry hint (OK or RED), e.g. access denied / geo-blocked account | **Storage** — see how much the app uses and clear the image cache |
+| **Pause indicator** — big icon, time and "Press OK to resume", so a pause never looks like a freeze | **Seek flash** — shows +3s / −3s and the new position |
+| ![Quick menu](screenshots/35-quick-menu.jpg) | ![Error](screenshots/36-error-retry.jpg) |
+| **Quick menu** — speed, picture size, sleep timer, audio/subtitles, "No sound? Try another player" | **Clear errors** with a retry hint (OK or RED), e.g. access denied / geo-blocked account |
+| ![Episodes](screenshots/37-episodes.jpg) | ![Next episode](screenshots/38-next-episode.jpg) |
+| **Series** — seasons, episodes and ✓ on episodes you finished | **Up next** card with countdown — OK to play now, any other key to cancel |
 
-> The new screenshots use a fictional demo library and test-pattern video, not real content.
+> The screenshots use a fictional demo library and test-pattern video, not real content.
 
-### Themes
+---
 
-**15 built-in themes**, each with its own accent colours and animated backdrop — two of them (Synthwave, Jujutsu Kaisen) are full video backgrounds. Cycle them in **Settings → Appearance → Theme** or with the remote:
+## ✨ New in 5.1.6
 
-Spider-Man · Sakura · Batman · Goku · Football · Angry Birds · One Piece · Neon Spider · Spider Skyline · Synthwave · Solo Leveling · Mega City · Ultra Instinct · Fortnite · Jujutsu Kaisen
+- **Programme guide under the preview.** While browsing Live, a panel under the mini preview shows what's on now and next — title, time, progress and minutes left.
+- **Source switcher that can't confuse you.** The current source is pinned on top with a ✓, and the list below shows only the *other* sources.
+- **A Quick menu you can actually reach.** It scrolls now, so Sleep timer, Playback settings and All settings are no longer cut off at the bottom.
+- **Long names scroll gently.** A highlighted group or channel name that doesn't fit scrolls slowly to show its full text, then returns. Short names never move.
+- **Calmer browsing.** Group and channel names stay on one line, and the theme wallpaper stays visible while you browse — it hides only in full-screen playback.
+- **Auto live format.** The app picks the stream format (TS or HLS) that works for each channel and remembers it — no more manual switching.
+- **Big playlists load faster.** Real progress in the banner — downloaded size, remaining size, channel count — and BACK cancels the load.
+- **Quicker source test.** Testing a source reads a small prefix instead of downloading the whole playlist first.
+- **Library cache that doesn't keep you waiting.** Your stored library shows instantly and refreshes in the background.
+- **Finer seeking in movies & series.** Skip steps of 3 / 5 / 10 seconds; holding the key jumps 10 s.
+- **Tidy Settings.** Sections are now collapsible — open only what you need, nothing was removed.
+- **A livelier start.** Animated startup logo, and loading dots with live speed while the first frame loads.
 
-Real captures from v4.9.10:
+| ![Settings accordion](screenshots/40-settings-accordion.jpg) | ![EPG panel](screenshots/41-epg-panel.jpg) |
+|---|---|
+| **Settings, tidied** — collapsible sections; Playback open with picture size, player engine and buffer mode | **Programme guide under the preview** — what's on now (with progress and minutes left) and what's next |
+
+---
+
+## 🎨 Themes
+
+**14 built-in themes**, each with its own accent colours and backdrop artwork.
+Cycle them in **Settings → Appearance → Theme**:
+
+Spider-Man · Sakura · Batman · Goku · Football · Angry Birds · One Piece · Neon Spider · Spider Skyline · Solo Leveling · Mega City · Ultra Instinct · Fortnite · Jujutsu Kaisen
 
 | | |
 |---|---|
-| ![Solo Leveling](screenshots/22-theme-solo-home.jpg) | ![Synthwave](screenshots/25-theme-synthwave-home.jpg) |
-| **Solo Leveling** | **Synthwave** — animated video background |
-| ![One Piece](screenshots/27-theme-onepiece-home.jpg) | ![Jujutsu Kaisen](screenshots/26-theme-jjk-home.jpg) |
-| **One Piece** | **Jujutsu Kaisen** — animated video background |
-| ![Spider Skyline](screenshots/23-theme-skyline-red-home.jpg) | |
-| **Spider Skyline** | |
+| ![Solo Leveling](screenshots/22-theme-solo-home.jpg) | ![Jujutsu Kaisen](screenshots/26-theme-jjk-home.jpg) |
+| **Solo Leveling** | **Jujutsu Kaisen** |
+| ![One Piece](screenshots/27-theme-onepiece-home.jpg) | ![Spider Skyline](screenshots/23-theme-skyline-red-home.jpg) |
+| **One Piece** | **Spider Skyline** |
 
 And the **Your sources** screen in three themes:
 
@@ -88,7 +112,7 @@ And the **Your sources** screen in three themes:
 - **Three source types** — M3U / M3U8 playlists, Xtream Codes accounts, Stalker (MAC) portals (via an optional [Vercel proxy](#stalker-portals--the-vercel-proxy)). Multiple sources, switch any time.
 - **Live TV, Movies, Series** with categories, channel counts and fast search.
 - **Favorites** and **Continue watching** — movies and episodes resume where you left off.
-- **Program guide (EPG)** and an info bar with channel number and stream details.
+- **Program guide (EPG)** — what's on now and next, on the channel row, in the player info bar and in the TV guide.
 - **Player engines** — Samsung AVPlay, with HTML5 + [hls.js](https://github.com/video-dev/hls.js), [mpegts.js](https://github.com/xqq/mpegts.js) and [DASH.js](https://github.com/Dash-Industry-Forum/dash.js) fallbacks. Chosen automatically, or set manually.
 - **Audio / subtitle tracks**, subtitle **delay and size**, **playback speed**, picture size (Fit / Stretch / Zoom), sleep timer, last-channel jump.
 - **Clear pause state**, seek feedback, loading banner with progress, and **retry hints** when a server answers with an error.
@@ -100,7 +124,7 @@ And the **Your sources** screen in three themes:
 - **Phone link** — pair a phone with a QR code to add sources without typing on the remote.
 - **Backup / restore** of sources, favorites and progress.
 - **Optional TMDB** descriptions and cast for movies and series.
-- **English and Arabic** (full RTL layout), 12/24-hour clock, 15 themes with animated backdrops.
+- **English and Arabic** (full RTL layout), 12/24-hour clock, 14 themes with backdrop artwork.
 
 ---
 
@@ -116,6 +140,8 @@ And the **Your sources** screen in three themes:
 ## Install on your TV with Apps2Samsung
 
 [**Apps2Samsung**](https://apps2samsung.com/) is a free, open-source side-loader for Samsung Tizen TVs. It runs on Windows, macOS, Linux and Android.
+
+> **Lumora is listed directly in the Apps2Samsung store** — open Apps2Samsung, find **Lumora** in the store, and tap Install. That is the easiest way to get it. The manual steps below are only for installing a specific `.wgt` file yourself. (Catalog entry: [`Apps2Samsung/tizen-community-packages`](https://github.com/Apps2Samsung/tizen-community-packages), package `mejri02__Lumora-TV_iptv_tizen.json`, tracking release `v5.1.6`.)
 
 ### 1. Enable Developer Mode on the TV
 
@@ -154,7 +180,7 @@ And the **Your sources** screen in three themes:
 1. Launch **Lumora** on the TV.
 2. Choose **Add source** and pick a type:
    - **M3U Playlist** — name + playlist URL
-   - **Xtream Codes** — server URL, username, password, live format (`m3u8` or `ts`)
+   - **Xtream Codes** — server URL, username, password, live format (`Auto`, `m3u8` or `ts`)
    - **Stalker portal** — portal URL + MAC address
 3. Press **Test connection**, then **Save**.
 4. Open the source → **Live TV**, pick a category and press **OK** to play.
@@ -185,13 +211,20 @@ The available keys are always shown in the bar at the bottom of each screen.
 
 ## Settings
 
+Settings are organised as collapsible sections — open a section to see its rows, BACK closes the section first, then exits.
+
 | Section | Options |
 |---|---|
+| **Phone** | Pair with code, link a phone |
 | **Appearance** | Language, theme, clock, animations |
-| **Playback** | Picture size, player engine, buffer size, resume, auto-next, skip step, info-bar time, reconnect attempts, keep awake, diagnostics, sleep timer, speed, subtitle delay / size |
+| **Playback** | Picture size, player engine, buffer size, resume, auto-next, skip step (3 / 5 / 10 s), info-bar time, reconnect attempts, keep awake, diagnostics, sleep timer, speed, subtitle delay / size |
+| **Guide** | Programme guide options |
 | **Library** | Sort order, open last source on launch, background refresh, cache lifetime, TMDB API key |
+| **Trakt** | Connect your Trakt.tv account |
 | **Security** | Parental lock, locked categories, PIN |
-| **Backup / Data** | Storage used, clear image cache, export / import backup, clear libraries, favorites, progress, reset, erase all |
+| **Backup** | Export / import backup |
+| **Data** | Storage used, clear image cache, clear libraries, favorites, progress, reset, erase all |
+| **About** | Version and app info |
 
 ### TMDB descriptions (optional)
 
@@ -234,17 +267,21 @@ Lumora-TV_iptv_tizen/
 ├── index.html          UI markup
 ├── css/style.css       Themes and layout
 ├── images/             Tiles, backdrops, theme art
+├── screenshots/        Screenshots used in this README
 └── js/
     ├── app/            UI layer
     │   ├── core.js       State, sources, storage keys
-    │   ├── browse.js     Lists, posters, loading banner, retry hints
-    │   ├── playback.js   Pause UI, seek flash, Up next, watched marks
+    │   ├── browse.js     Lists, posters, loading banner, retry hints, name marquee
+    │   ├── playback.js   Pause UI, seek flash, Up next, watched marks, EPG panel
     │   ├── quick.js      Quick menu (speed, subtitles, engine switch)
-    │   ├── settings.js   Settings screen, storage tools
-    │   └── library.js · favorites.js · link.js · input.js · hub.js · home.js · form.js · modal.js · overlays.js · catalog.js · ui.js · start.js
+    │   ├── settings.js   Settings screen (accordion), storage tools
+    │   ├── hub.js        Home screen, source switcher
+    │   ├── link.js       Phone pairing (QR / code)
+    │   ├── trakt.js      Trakt.tv
+    │   └── library.js · favorites.js · input.js · home.js · form.js · modal.js · overlays.js · catalog.js · ui.js · start.js · tvguide.js · vscroller.js
     ├── player.js       AVPlay / HTML5 / hls.js / mpegts.js / dash.js engine chain
     ├── playerctl.js    Speed, subtitle delay/size, no-audio fallback
-    ├── xtream.js       Xtream Codes client
+    ├── xtream.js       Xtream Codes client (Auto format, EPG)
     ├── stalker.js      Stalker portal client (uses the proxy)
     ├── m3u.js          M3U parser
     ├── tmdb.js         TMDB metadata
