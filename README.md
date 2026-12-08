@@ -1,130 +1,131 @@
-<div align="center">
+# Lumora TV
 
-<img src="screenshots/icon.png" width="120" alt="Lumora TV">
+**A fast IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer) — version 5.1.8.**
 
-# 🕷️ Lumora TV
+![Lumora Home — Football theme](screenshots/hub-football.jpg)
 
-**Your channels, your movies, your series — on the big screen, driven by the remote in your hand.**
-
-A fast, remote-friendly IPTV player for Samsung Smart TVs (Tizen).
-Bring your own M3U playlist, Xtream Codes account or Stalker portal — Lumora handles the rest.
-
-![Platform](https://img.shields.io/badge/platform-Samsung%20Tizen%205.0%2B-1428A0)
-![Version](https://img.shields.io/badge/version-5.1.6-8b5cf6)
-![License](https://img.shields.io/badge/license-MIT-22c55e)
-![Languages](https://img.shields.io/badge/languages-English%20%7C%20Arabic-22d3ee)
-
-![Lumora TV demo](screenshots/demo.gif)
-
-[![Download](https://img.shields.io/badge/Download-Lumora--TV.wgt-8b5cf6?style=for-the-badge)](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest/download/Lumora-TV.wgt)
-
-</div>
-
-> **Player only.** Lumora TV ships with no channels, playlists or content.
-> You add your own sources, and you are responsible for them and for having the right to watch them.
+> **Player only.** Lumora provides no streams, channels or playlists of its own. You enter your own Xtream Codes, Stalker Portal or M3U account and it plays what your provider gives you.
 
 ---
 
-## Why Lumora
+## Launch animation
 
-- **Remote-first.** Everything is built for ▲ ▼ ◀ ▶ + OK. No mouse, no keyboard, no typing long URLs on a remote — pair your phone once and send sources from it instead.
-- **Your sources, your way.** M3U, Xtream Codes and Stalker portals, several at a time, switched in seconds. The app remembers the stream format that works for each channel.
-- **Made for the living room.** Big text, clear focus, Arabic with a full right-to-left layout, and 14 themes — from Spider-Man to Solo Leveling — so the TV feels like yours.
+![Lumora launch animation](screenshots/splash.gif)
+
+On launch, the Lumora mark breathes with a soft glow while the `LUMORA` wordmark fades in — a short CSS animation (`breathe`, `markGlow`, `wordIn`) that plays before the Home screen appears. It can be switched off in **Settings → Performance → Animations**.
+
+## In-app animation
+
+With **Animations** enabled (**Settings → Performance → Animations**), the interface moves with the remote: focus glides across the Home tiles, lists follow the cursor as it moves, screens fade into each other, and match rows glide under the cursor.
+
+![Home — focus glides across tiles](screenshots/anim-hub-focus.gif)
+
+![Home to Live TV — screen transition](screenshots/anim-transition.gif)
+
+![Browse — focus moves down the channel list](screenshots/anim-browse.gif)
+
+![Matches — focus glides across match rows](screenshots/anim-matches.gif)
+
+---
+
+## ✨ Highlights
+
+- **Shaka Player** — HLS and DASH play through `AVPlay → Shaka → native`. TS/FLV use AVPlay → mpegts.js → native.
+- **Matches** — live scores and fixtures powered by 365Scores, with a **Tomorrow** tab, reminders that auto-zap to the match, and **Where to Watch** (exact 365Scores broadcast channels matched to your provider's channels). Match times follow the TV's own clock.
+- **No-posters mode** — text-only lists for slower TVs or metered connections (Settings → Performance).
+- **Watched & in-progress marks** — watched movies/episodes get a green ✓, unfinished ones show `▶ time (%)` with a progress bar, and each series header shows `✓ x/y`.
+- **Performance section** — Light mode, animations, prebuffer next channel, background library refresh.
+- **Hide / Move** — 🟢 Green hides an item (with restore), ⏸ Pause reorders the focused category or item.
+- **Section tabs + Go to menu** — Live TV / Movies / Series tabs, and a Go to menu (STOP key) for quick jumps.
+- **Crash reporting with consent** — if the app crashes, it asks before sending a redacted report as a GitHub issue.
+- **15 themes**, including the plain **Minimal** theme, with **Football as the first-install default**. All theme images are AI-generated.
+- **TV-local match times** — kickoffs are shown in the TV's own timezone.
 
 ---
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Sources](screenshots/02-sources.jpg) | ![Main menu](screenshots/05-main-menu.jpg) |
-| **Sources** — all your playlists and accounts in one place | **Main menu** — Live TV, Movies, Series, Favorites, Continue |
-| ![Channels](screenshots/06-channels.jpg) | ![Live preview](screenshots/07-live-preview.jpg) |
-| **Channels** — categories, counts and instant search | **Live preview** — press OK once to preview, again for full screen |
-| ![Fullscreen](screenshots/08-fullscreen.jpg) | ![Channel overlay](screenshots/09-channel-overlay.jpg) |
-| **Full screen** playback | **Channel overlay** while watching |
-| ![Add M3U](screenshots/03-add-source-m3u.jpg) | ![Add Xtream](screenshots/04-add-source-xtream.jpg) |
-| **Add source** — M3U playlist | **Add source** — Xtream Codes |
-| ![Link phone](screenshots/01-link-phone.jpg) | ![Arabic](screenshots/11-arabic-rtl.jpg) |
-| **Link a phone** — pair by QR code or code | **Arabic** with full right-to-left layout |
-| ![Arabic menu](screenshots/12-arabic-menu.jpg) | ![Splash](screenshots/30-splash.jpg) |
-| **Arabic** main menu | **Splash** with the animated logo |
-| ![Loading](screenshots/31-movies-loading.jpg) | ![Movies](screenshots/32-movies-grid.jpg) |
-| **Loading banner** — spinner, seconds counter and progress bar while a big library downloads | **Movies** — posters, ratings, details panel and a green **✓ watched** badge |
-| ![Paused](screenshots/33-player-paused.jpg) | ![Seek](screenshots/34-seek-flash.jpg) |
-| **Pause indicator** — big icon, time and "Press OK to resume", so a pause never looks like a freeze | **Seek flash** — shows +3s / −3s and the new position |
-| ![Quick menu](screenshots/35-quick-menu.jpg) | ![Error](screenshots/36-error-retry.jpg) |
-| **Quick menu** — speed, picture size, sleep timer, audio/subtitles, "No sound? Try another player" | **Clear errors** with a retry hint (OK or RED), e.g. access denied / geo-blocked account |
-| ![Episodes](screenshots/37-episodes.jpg) | ![Next episode](screenshots/38-next-episode.jpg) |
-| **Series** — seasons, episodes and ✓ on episodes you finished | **Up next** card with countdown — OK to play now, any other key to cancel |
+All screenshots below are real captures of the app running on the TV engine (Chromium 63).
 
-> The screenshots use a fictional demo library and test-pattern video, not real content.
+### Matches — live scores, Tomorrow tab, Where to Watch
 
----
+![Matches screen](screenshots/matches.jpg)
 
-## ✨ New in 5.1.6
+### Movies — TMDB posters, ratings, details
 
-- **Programme guide under the preview.** While browsing Live, a panel under the mini preview shows what's on now and next — title, time, progress and minutes left.
-- **Source switcher that can't confuse you.** The current source is pinned on top with a ✓, and the list below shows only the *other* sources.
-- **A Quick menu you can actually reach.** It scrolls now, so Sleep timer, Playback settings and All settings are no longer cut off at the bottom.
-- **Long names scroll gently.** A highlighted group or channel name that doesn't fit scrolls slowly to show its full text, then returns. Short names never move.
-- **Calmer browsing.** Group and channel names stay on one line, and the theme wallpaper stays visible while you browse — it hides only in full-screen playback.
-- **Auto live format.** The app picks the stream format (TS or HLS) that works for each channel and remembers it — no more manual switching.
-- **Big playlists load faster.** Real progress in the banner — downloaded size, remaining size, channel count — and BACK cancels the load.
-- **Quicker source test.** Testing a source reads a small prefix instead of downloading the whole playlist first.
-- **Library cache that doesn't keep you waiting.** Your stored library shows instantly and refreshes in the background.
-- **Finer seeking in movies & series.** Skip steps of 3 / 5 / 10 seconds; holding the key jumps 10 s.
-- **Tidy Settings.** Sections are now collapsible — open only what you need, nothing was removed.
-- **A livelier start.** Animated startup logo, and loading dots with live speed while the first frame loads.
+![Movies grid](screenshots/movies.jpg)
 
-| ![Settings accordion](screenshots/40-settings-accordion.jpg) | ![EPG panel](screenshots/41-epg-panel.jpg) |
-|---|---|
-| **Settings, tidied** — collapsible sections; Playback open with picture size, player engine and buffer mode | **Programme guide under the preview** — what's on now (with progress and minutes left) and what's next |
+### Series — episode stills, watched count
 
----
-
-## 🎨 Themes
-
-**14 built-in themes**, each with its own accent colours and backdrop artwork.
-Cycle them in **Settings → Appearance → Theme**:
-
-Spider-Man · Sakura · Batman · Goku · Football · Angry Birds · One Piece · Neon Spider · Spider Skyline · Solo Leveling · Mega City · Ultra Instinct · Fortnite · Jujutsu Kaisen
-
-| | |
-|---|---|
-| ![Solo Leveling](screenshots/22-theme-solo-home.jpg) | ![Jujutsu Kaisen](screenshots/26-theme-jjk-home.jpg) |
-| **Solo Leveling** | **Jujutsu Kaisen** |
-| ![One Piece](screenshots/27-theme-onepiece-home.jpg) | ![Spider Skyline](screenshots/23-theme-skyline-red-home.jpg) |
-| **One Piece** | **Spider Skyline** |
-
-And the **Your sources** screen in three themes:
-
-| | | |
-|---|---|---|
-| ![Spider Skyline sources](screenshots/21-theme-skyline-sources.jpg) | ![JJK sources](screenshots/24-theme-jjk-sources.jpg) | ![Neon Spider sources](screenshots/20-theme-neonspider-sources.jpg) |
-
-> The screenshots above were captured with a local demo playlist (test pattern streams), not real channels.
+![Series seasons screen](screenshots/series.jpg)
 
 ---
 
 ## Features
 
-- **Three source types** — M3U / M3U8 playlists, Xtream Codes accounts, Stalker (MAC) portals (via an optional [Vercel proxy](#stalker-portals--the-vercel-proxy)). Multiple sources, switch any time.
-- **Live TV, Movies, Series** with categories, channel counts and fast search.
-- **Favorites** and **Continue watching** — movies and episodes resume where you left off.
-- **Program guide (EPG)** — what's on now and next, on the channel row, in the player info bar and in the TV guide.
-- **Player engines** — Samsung AVPlay, with HTML5 + [hls.js](https://github.com/video-dev/hls.js), [mpegts.js](https://github.com/xqq/mpegts.js) and [DASH.js](https://github.com/Dash-Industry-Forum/dash.js) fallbacks. Chosen automatically, or set manually.
-- **Audio / subtitle tracks**, subtitle **delay and size**, **playback speed**, picture size (Fit / Stretch / Zoom), sleep timer, last-channel jump.
-- **Clear pause state**, seek feedback, loading banner with progress, and **retry hints** when a server answers with an error.
-- **Watched ✓** marks on movies and episodes, **Up next** card and auto-play of the next episode.
-- **No sound? Try another player** — switches engine automatically when a stream has no audio.
-- **Auto-reconnect** with configurable retries when a stream drops.
-- **Parental lock** with PIN, and lockable categories.
-- **Hide / reorder categories**, sort A–Z, library cache with background refresh, and **storage tools** (usage meter, clear image cache) to keep the TV's memory free.
-- **Phone link** — pair a phone with a QR code to add sources without typing on the remote.
-- **Backup / restore** of sources, favorites and progress.
-- **Optional TMDB** descriptions and cast for movies and series.
-- **English and Arabic** (full RTL layout), 12/24-hour clock, 14 themes with backdrop artwork.
+### Watching
+
+- **Live TV, Movies and Series** from Xtream Codes, Stalker Portal (MAC) or M3U playlists.
+- **Adaptive playback** — HLS/DASH: AVPlay → Shaka → native; TS/FLV: AVPlay → mpegts.js → native. Automatic format detection — streams always play in Auto format.
+- **Fast zapping** and **prebuffer next channel** for near-instant channel changes.
+- **Live preview** in the channel list (Quick panel), **mini player** when browsing.
+- **Channel numbers** — type a number to jump straight to a channel; `0` returns to the last channel.
+- **Sleep timer** — 15 / 30 / 60 / 90 / 120 minutes.
+- **Subtitles** — OpenSubtitles search, subtitle URL, per-source delay, size setting, automatic audio/subtitle language.
+- **Resume** movies and episodes where you left off, **auto-next episode**, configurable skip step (3 / 5 / 10 / 20 / 30 s).
+
+### Library
+
+- **Favorites**, **Continue Watching** and **Recently watched** on the Home screen.
+- **Watched ✓ / in-progress ▶** marks everywhere, with a per-series `✓ x/y` count.
+- **Hide** items you don't want (restorable) and **Move** categories or items into your own order.
+- **Search** within each section, **sort** options, **clean channel names**, adult filter.
+- **TMDB posters, descriptions, ratings and year** for movies and series (optional API key in Settings → Library).
+- **Backup / restore** via QR code, and **reopen last channel** on launch (optional).
+
+### Matches
+
+- Live scores, today's fixtures and **tomorrow's fixtures** (Tomorrow tab, fetched on demand).
+- **Reminders** — set one on a match and the app zaps to it automatically at kickoff.
+- **Where to Watch** — shows the exact channels broadcasting the match (from 365Scores), matched against your provider's channels. If 365Scores names no channel, it stays empty — nothing is guessed.
+- **My Teams / favourite teams**, leagues filter, calendar view.
+- Match detail with a venue photo behind the scoreboard.
+- Times are shown in the **TV's own timezone**.
+
+> **Credit:** the Matches interface is adapted from the [APL TV](https://github.com/Knikt/APL-TV) app, with changes made to suit Lumora (see `THIRD-PARTY-NOTICES.md` for the full attribution and licence).
+
+### Guide (EPG)
+
+- Up to **7 days** of programme data (Settings → Guide → EPG days: 1 / 2 / 3 / 5 / 7; default 3).
+- Guide data comes **only from your provider** (Xtream/Stalker short EPG or XMLTV) — no public EPG sources.
+- Now/next bars in the channel list, programme reminders with auto-zap.
+
+### Personalisation
+
+- **15 themes** — Web Guard, Sakura, Night Guard, Golden Warrior, Football, Sunny Birds, Warriors Trio, Neon Mask, City Skyline, Shadow Hunter, Shadow Legion, Cosmic Ring, Neon City, Cursed Flames and Minimal. The whole interface (browser and player) follows the theme's colours.
+- **Football is the first-install default**; Minimal is a plain, picture-free theme for a calmer look.
+- **All theme images are AI-generated.**
+- **Custom wallpapers** — send any photo from your phone via the Connect page (QR code on the TV) and it becomes the app background.
+- **4 languages** — English, العربية, Français, Español.
+- **Light mode** and **No-posters mode** for older or slower TVs.
+
+### Safety & privacy
+
+- **Parental lock / PIN** and locked categories.
+- **Crash reporting asks first** — a report is only sent if you choose *Send once* or *Always send*; it contains only the app version, TV model and redacted error lines (no account or stream details). Reports are filed as GitHub issues.
+- **No account data leaves the TV** except through the features you enable (Stalker proxy, crash reports, Trakt).
+
+---
+
+## 🎨 Themes
+
+| Football (default) | Minimal | Sakura | Night Guard |
+|---|---|---|---|
+| ![Football theme](screenshots/hub-football.jpg) | ![Minimal theme](screenshots/hub-minimal.jpg) | ![Sakura theme](screenshots/hub-sakura.jpg) | ![Night Guard theme](screenshots/hub-nightguard.jpg) |
+| Golden Warrior | Warriors Trio | City Skyline | Cosmic Ring |
+| ![Golden Warrior theme](screenshots/hub-golden-warrior.jpg) | ![Warriors Trio theme](screenshots/hub-warriors-trio.jpg) | ![City Skyline theme](screenshots/hub-skyline.jpg) | ![Cosmic Ring theme](screenshots/hub-cosmic-ring.jpg) |
+
+All 15 themes: Web Guard, Sakura, Night Guard, Golden Warrior, **Football** (default), Sunny Birds, Warriors Trio, Neon Mask, City Skyline, Shadow Hunter, Shadow Legion, Cosmic Ring, Neon City, Cursed Flames, **Minimal**. All theme images are AI-generated.
 
 ---
 
@@ -133,7 +134,7 @@ And the **Your sources** screen in three themes:
 - A Samsung Smart TV running **Tizen 5.0 or newer** (roughly 2019 models and later).
 - TV and computer (or phone) on the **same network**.
 - A Samsung account (used once to create the signing certificate).
-- The `Lumora-TV.wgt` file — [download the latest release](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest/download/Lumora-TV.wgt).
+- The `Lumora-TV.wgt` file — from the [Releases page](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest).
 
 ---
 
@@ -141,7 +142,7 @@ And the **Your sources** screen in three themes:
 
 [**Apps2Samsung**](https://apps2samsung.com/) is a free, open-source side-loader for Samsung Tizen TVs. It runs on Windows, macOS, Linux and Android.
 
-> **Lumora is listed directly in the Apps2Samsung store** — open Apps2Samsung, find **Lumora** in the store, and tap Install. That is the easiest way to get it. The manual steps below are only for installing a specific `.wgt` file yourself. (Catalog entry: [`Apps2Samsung/tizen-community-packages`](https://github.com/Apps2Samsung/tizen-community-packages), package `mejri02__Lumora-TV_iptv_tizen.json`, tracking release `v5.1.6`.)
+> **Lumora is listed directly in the Apps2Samsung store** — open Apps2Samsung, find **Lumora** in the store, and tap Install. That is the easiest way to get it. The manual steps below are only for installing a specific `.wgt` file yourself. (Catalog entry: [`Apps2Samsung/tizen-community-packages`](https://github.com/Apps2Samsung/tizen-community-packages), package `mejri02__Lumora-TV_iptv_tizen.json` — the store tracks the last published release.)
 
 ### 1. Enable Developer Mode on the TV
 
@@ -163,16 +164,6 @@ And the **Your sources** screen in three themes:
 6. Click **Install** and wait for the success message.
 7. On the TV, open **Apps** and launch **Lumora**.
 
-### Troubleshooting
-
-| Problem | What to check |
-|---|---|
-| TV not found when scanning | Developer Mode is **On**, the TV was restarted, both devices are on the same network. Try entering the TV IP manually. |
-| Connection refused / install fails | The **Host PC IP** in the TV's Developer Mode screen must match the computer you are installing from. Update it and restart the TV. |
-| Certificate / signing error | Sign in to your Samsung account again in Apps2Samsung and retry. |
-| App disappears after a while | Developer-mode apps can be removed if Developer Mode is switched off or the certificate expires. Re-install the same `.wgt`. |
-| Video stutters or won't start | Settings → **Player engine** → try *Samsung AVPlay* or *HTML5 / Hls.js*. Increase **Buffer size** to *Stable*. |
-
 ---
 
 ## Quick start
@@ -180,12 +171,12 @@ And the **Your sources** screen in three themes:
 1. Launch **Lumora** on the TV.
 2. Choose **Add source** and pick a type:
    - **M3U Playlist** — name + playlist URL
-   - **Xtream Codes** — server URL, username, password, live format (`Auto`, `m3u8` or `ts`)
+   - **Xtream Codes** — server URL, username, password (stream format is always **Auto**)
    - **Stalker portal** — portal URL + MAC address
 3. Press **Test connection**, then **Save**.
 4. Open the source → **Live TV**, pick a category and press **OK** to play.
 
-Typing URLs with a TV remote is slow — use **Link phone** (Home screen) or the **Phone** button on the Add source form to enter them from your phone instead.
+Enter URLs from your phone instead — use **Link phone** (Home screen) or the **Phone** button on the Add source form.
 
 ---
 
@@ -196,12 +187,15 @@ Typing URLs with a TV remote is slow — use **Link phone** (Home screen) or the
 | **▲ ▼ ◀ ▶** | Navigate |
 | **OK** | Open / Play (press again in the list for full screen) |
 | **Back ↩** | Go back / Exit |
-| 🟢 **Green** | Edit source · Picture size (player) · Hide / Move category |
-| 🟡 **Yellow** | Settings · Favorite |
-| 🔵 **Blue** | Search · Audio / Subtitles (player) · Remove source |
-| 🔴 **Red** | Refresh / Clear library · Sleep timer (player) |
+| 🟢 **Green** | Hide item (browse) |
+| 🟡 **Yellow** | Favorite (browse) · Sources (Home) |
+| 🔵 **Blue** | Search (browse) |
+| 🔴 **Red** | Refresh |
+| ⏸ **Pause** | Move category / item (browse) |
+| **■ Stop** | Go to menu |
+| **MENU** | Quick menu · Settings (Home) |
 | **INFO** | Lock category |
-| **0 – 9** | Jump to a channel number · **0** main menu / last channel |
+| **0 – 9** | Jump to a channel number · **0** last channel |
 | **CH ▲ ▼** | Zap channels |
 | **⏪ ⏯ ⏩** | Seek / pause (movies and series) |
 
@@ -217,14 +211,15 @@ Settings are organised as collapsible sections — open a section to see its row
 |---|---|
 | **Phone** | Pair with code, link a phone |
 | **Appearance** | Language, theme, clock, animations |
-| **Playback** | Picture size, player engine, buffer size, resume, auto-next, skip step (3 / 5 / 10 s), info-bar time, reconnect attempts, keep awake, diagnostics, sleep timer, speed, subtitle delay / size |
-| **Guide** | Programme guide options |
-| **Library** | Sort order, open last source on launch, background refresh, cache lifetime, TMDB API key |
-| **Trakt** | Connect your Trakt.tv account |
+| **Performance** | Light mode, animations, prebuffer next channel, refresh library in background, No-posters mode |
+| **Playback** | Picture size, player engine (Automatic / AVPlay / HTML5-Shaka / MPEG-TS only), buffer mode, fast zapping, resume, auto-next, skip step (3 / 5 / 10 / 20 / 30 s), info-bar duration, reconnect attempts, live preview, sleep timer, subtitle/audio language |
+| **Guide** | EPG days (1 / 2 / 3 / 5 / 7), Stalker time zone |
+| **Library** | Sort order, clean names, adult filter, open last source, reopen last channel, auto-refresh, cache lifetime, TMDB API key |
+| **Trakt** | Client ID, Client Secret, Connect, Sync watched, Disconnect |
 | **Security** | Parental lock, locked categories, PIN |
-| **Backup** | Export / import backup |
+| **Backup** | Export / import backup via QR |
 | **Data** | Storage used, clear image cache, clear libraries, favorites, progress, reset, erase all |
-| **About** | Version and app info |
+| **About** | Version and app info — Developed by Mejri02 |
 
 ### TMDB descriptions (optional)
 
@@ -249,13 +244,19 @@ The ready-to-deploy proxy lives in its own repo: **[github.com/mejri02/lumora-st
 **3. Add it to Lumora**
 1. **Add source → Stalker portal** → enter the portal URL and MAC.
 2. Open **Advanced → Cookie proxy URL** and enter `https://YOUR-PROJECT.vercel.app/api`.
-3. **Test connection → Save**. Later: highlight the source and press 🟢 **Green** to edit.
+3. **Test connection → Save**.
 
-> **From the phone / web interface:** "Link phone" sends only the portal URL and MAC, so the source arrives using the app's default proxy. Once it appears on the TV, press 🟢 **Green → Advanced → Cookie proxy URL** and paste your own address. Building the app yourself? Set `STALKER_PROXY` in `js/config.js` to use yours for every source.
+> **From the phone / web interface:** "Link phone" sends only the portal URL and MAC, so the source arrives using the app's default proxy. Once it appears on the TV, edit the source → **Advanced → Cookie proxy URL** and paste your own address. Building the app yourself? Set `STALKER_PROXY` in `js/config.js` to use yours for every source.
 
 **Keep it private (recommended):** in Vercel → *Settings → Environment Variables* add `PROXY_KEY` (a long secret) and use `https://YOUR-PROJECT.vercel.app/api?key=SECRET` in the app; optionally `ALLOWED_HOSTS` to lock it to your portal. Portal blocked in your country? Change the **Function Region** in Vercel → *Settings → Functions*.
 
-Full guide, options and troubleshooting: see the [proxy repo's README](https://github.com/mejri02/lumora-stalker-proxy#readme).
+Full guide and options: see the [proxy repo's README](https://github.com/mejri02/lumora-stalker-proxy#readme).
+
+---
+
+## Crash reporting
+
+If Lumora crashes, the next launch asks what to do: **Send once**, **Always send**, **View report** or **Do not send**. A sent report contains only the app version, the TV model and the last redacted error lines — no usernames, passwords, stream URLs or account data. It is filed as a GitHub issue in this repo through a small relay. Nothing is sent without your choice.
 
 ---
 
@@ -263,39 +264,57 @@ Full guide, options and troubleshooting: see the [proxy repo's README](https://g
 
 ```
 Lumora-TV_iptv_tizen/
-├── config.xml          Tizen widget manifest
+├── config.xml          Tizen widget manifest (version 5.1.8, Tizen 5.0)
 ├── index.html          UI markup
 ├── css/style.css       Themes and layout
-├── images/             Tiles, backdrops, theme art
+├── images/             Tiles, backdrops, theme art (all AI-generated)
 ├── screenshots/        Screenshots used in this README
+├── THIRD-PARTY-NOTICES.md
 └── js/
     ├── app/            UI layer
     │   ├── core.js       State, sources, storage keys
     │   ├── browse.js     Lists, posters, loading banner, retry hints, name marquee
     │   ├── playback.js   Pause UI, seek flash, Up next, watched marks, EPG panel
-    │   ├── quick.js      Quick menu (speed, subtitles, engine switch)
+    │   ├── quick.js      Quick menu (subtitles, engine switch)
     │   ├── settings.js   Settings screen (accordion), storage tools
     │   ├── hub.js        Home screen, source switcher
-    │   ├── link.js       Phone pairing (QR / code)
+    │   ├── matches.js    Matches screen (list, detail, reminders, calendar)
+    │   ├── sports.js     365Scores / ESPN / SportScore data
+    │   ├── leagues.js    Leagues picker
+    │   ├── reminders.js  Match reminders
+    │   ├── wallpaper.js  Custom wallpapers (ntfy / QR)
     │   ├── trakt.js      Trakt.tv
-    │   └── library.js · favorites.js · input.js · home.js · form.js · modal.js · overlays.js · catalog.js · ui.js · start.js · tvguide.js · vscroller.js
-    ├── player.js       AVPlay / HTML5 / hls.js / mpegts.js / dash.js engine chain
-    ├── playerctl.js    Speed, subtitle delay/size, no-audio fallback
+    │   ├── link.js       Phone pairing (QR / code)
+    │   └── library.js · favorites.js · input.js · home.js · form.js · modal.js · overlays.js · catalog.js · ui.js · start.js · tvguide.js · vscroller.js · lumora2.js · cast.js · features.js · focus.js · bootload.js · snapshots.js
+    ├── player.js       AVPlay / Shaka / mpegts.js engine chain
+    ├── playerctl.js    Subtitle delay/size, no-audio fallback
     ├── xtream.js       Xtream Codes client (Auto format, EPG)
     ├── stalker.js      Stalker portal client (uses the proxy)
     ├── m3u.js          M3U parser
     ├── tmdb.js         TMDB metadata
     ├── net.js          Network layer, retries, image cache
     ├── store.js        IndexedDB library cache
-    ├── i18n.js         English / Arabic strings
+    ├── i18n.js         English / Arabic / French / Spanish strings
     ├── settings.js     Persistent settings
     ├── icons.js        Icon set
+    ├── lumora.js       Crash reporting, session tracking
+    ├── helper.js       Helper service client
     ├── config.js       Version, default proxy, relay
     ├── qr.js           QR code for phone pairing
-    └── lib/            hls.min.js, mpegts.js, dash.js
+    └── lib/            shaka-player.compiled.js, mpegts.js, dayjs, fflate, gsap, idb
 ```
 
 To repackage, zip the contents of the folder (with `config.xml` at the root) and rename the archive to `.wgt`.
+
+---
+
+## Credits
+
+- **Matches interface** — adapted from [APL TV](https://github.com/Knikt/APL-TV) (MIT), with changes made to suit Lumora. Full attribution and licence in `THIRD-PARTY-NOTICES.md`.
+- **Match data** — 365Scores, SportScore and ESPN (shown in-app as "Powered by SportScore · ESPN").
+- **Playback** — [Shaka Player](https://github.com/shaka-project/shaka-player) (Apache 2.0), mpegts.js.
+- **Metadata** — [TMDB](https://www.themoviedb.org/) for posters, descriptions and ratings.
+- **Theme images** — all AI-generated.
 
 ---
 
