@@ -180,6 +180,31 @@ Enter URLs from your phone instead — use **Link phone** (Home screen) or the *
 
 ---
 
+## LumoraBridge — the phone companion
+
+**LumoraBridge** is the Android companion app for Lumora TV. It turns your phone into the TV's remote, its bridge to Stalker portals and YouTube, and the easiest way to send photos and accounts to the TV. Download it from the [Releases page](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) alongside the TV app (`LumoraBridge-1.0.0-debug.apk`).
+
+### Link the phone to the TV
+
+1. Install LumoraBridge on your Android phone.
+2. Put the phone and the TV on the **same Wi-Fi network or hotspot**.
+3. On the TV, open **Link phone** (Home screen) and scan the QR code with LumoraBridge (**Scan TV QR**), or add the TV by code. One QR code pairs the phone — the pairing secret itself never travels over the network; only signed messages do.
+4. Once linked, the TV learns the phone's bridge address automatically — no IP address to type.
+
+### What it does
+
+- **Remote control** — D-pad, system and transport keys, colour keys, CH +/−, VOL +/−, digit keys, live text typing, and one-tap quick buttons for Sports, Guide, Movies and Series. A sleep timer is built in.
+- **TV online indicator** — see at a glance whether the TV is connected.
+- **Send photos as wallpaper** — pick a photo on the phone and it becomes the TV background (compressed automatically, 1 MB limit).
+- **Send accounts from the phone** — enter an Xtream, Stalker or M3U account once in the app and send it to the TV. Passwords and MAC addresses are typed fresh and are never stored on the phone.
+- **Bridge for Stalker and YouTube** — the phone relays Stalker portal calls and YouTube for the TV, so portals that need special headers work from the TV, and YouTube videos shared from the phone play on the TV.
+- **Backup and restore** — back up the TV's settings to the phone and restore them later.
+- **Connection test** — checks the bridge server, the TV link and the Stalker proxy in one tap.
+- **Match alerts** — get notified when one of your favourite teams kicks off.
+- **Arabic and English** interface, dark theme, with hotspot auto-start and a bridge watchdog keeping the connection up.
+
+---
+
 ## Remote control
 
 | Key | Action |
