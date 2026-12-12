@@ -2,7 +2,7 @@
 
 **A fast IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer) — version 5.1.8.**
 
-![Lumora Home — Meadow theme](screenshots/hub-meadow.jpg)
+![Lumora Home — Meadow theme](screenshots/hub-meadow.jpg?v=20261212b)
 
 > **Player only.** Lumora provides no streams, channels or playlists of its own. You enter your own Xtream Codes, Stalker Portal or M3U account and it plays what your provider gives you.
 
@@ -10,7 +10,7 @@
 
 ## Launch animation
 
-![Lumora launch animation](screenshots/splash.gif)
+![Lumora launch animation](screenshots/splash.gif?v=20261212b)
 
 On launch, the Lumora mark breathes with a soft glow while the `LUMORA` wordmark fades in — a short CSS animation (`breathe`, `markGlow`, `wordIn`) that plays before the Home screen appears. It can be switched off in **Settings → Performance → Animations**.
 
@@ -18,13 +18,13 @@ On launch, the Lumora mark breathes with a soft glow while the `LUMORA` wordmark
 
 With **Animations** enabled (**Settings → Performance → Animations**), the interface moves with the remote: focus glides across the Home tiles, theme backgrounds cross-fade, lists follow the cursor as it moves, screens fade into each other, and match rows glide under the cursor. Holding an arrow key starts repeating after a short, comfortable delay, so long lists stay easy to travel without overshooting.
 
-![Home — focus glides across tiles](screenshots/anim-hub-focus.gif)
+![Home — focus glides across tiles](screenshots/anim-hub-focus.gif?v=20261212b)
 
-![Home to Live TV — screen transition](screenshots/anim-transition.gif)
+![Home to Live TV — screen transition](screenshots/anim-transition.gif?v=20261212b)
 
-![Browse — focus moves down the channel list](screenshots/anim-browse.gif)
+![Browse — focus moves down the channel list](screenshots/anim-browse.gif?v=20261212b)
 
-![Matches — focus glides across match rows](screenshots/anim-matches.gif)
+![Matches — focus glides across match rows](screenshots/anim-matches.gif?v=20261212b)
 
 ---
 
@@ -50,35 +50,35 @@ Captures of the current interface (Arabic, right-to-left) with demo library data
 
 ### Live TV — preview, programme panel and action pills
 
-![Live TV with side preview and Favourite / Add-to-list pills](screenshots/live-tv.jpg)
+![Live TV with side preview and Favourite / Add-to-list pills](screenshots/live-tv.jpg?v=20261212b)
 
 ### Matches — Live now, Today, Yesterday and Where to Watch
 
-![Matches screen](screenshots/matches.jpg)
+![Matches screen](screenshots/matches.jpg?v=20261212b)
 
 ### Movies — poster grid and details
 
-![Movies grid](screenshots/movies.jpg)
+![Movies grid](screenshots/movies.jpg?v=20261212b)
 
 ### Series — seasons and episodes
 
-![Series screen](screenshots/series.jpg)
+![Series screen](screenshots/series.jpg?v=20261212b)
 
 ### Favourites and My Lists
 
-![Favourites and My Lists tabs](screenshots/favourites.jpg)
+![Favourites and My Lists tabs](screenshots/favourites.jpg?v=20261212b)
 
 ### Settings
 
-![Settings screen](screenshots/settings.jpg)
+![Settings screen](screenshots/settings.jpg?v=20261212b)
 
 ### Stalker — download and link the phone app from one screen
 
-![Stalker screen with download and pairing QR codes](screenshots/stalker-qr.jpg)
+![Stalker screen with download and pairing QR codes](screenshots/stalker-qr.jpg?v=20261212b)
 
 ### Home in English
 
-![Lumora Home in English](screenshots/hub-english.jpg)
+![Lumora Home in English](screenshots/hub-english.jpg?v=20261212b)
 
 ---
 
@@ -141,13 +141,13 @@ Captures of the current interface (Arabic, right-to-left) with demo library data
 
 ## 🎨 Themes
 
-![Theme picker with all 15 themes](screenshots/themes-picker.jpg)
+![Theme picker with all 15 themes](screenshots/themes-picker.jpg?v=20261212b)
 
 | Meadow | Football (default) | Sakura | Golden Field |
 |---|---|---|---|
-| ![Meadow theme](screenshots/hub-meadow.jpg) | ![Football theme](screenshots/hub-football.jpg) | ![Sakura theme](screenshots/hub-sakura.jpg) | ![Golden Field theme](screenshots/hub-golden-field.jpg) |
+| ![Meadow theme](screenshots/hub-meadow.jpg?v=20261212b) | ![Football theme](screenshots/hub-football.jpg?v=20261212b) | ![Sakura theme](screenshots/hub-sakura.jpg?v=20261212b) | ![Golden Field theme](screenshots/hub-golden-field.jpg?v=20261212b) |
 | City Skyline | Aurora | Ocean | Minimal |
-| ![City Skyline theme](screenshots/hub-city-skyline.jpg) | ![Aurora theme](screenshots/hub-aurora.jpg) | ![Ocean theme](screenshots/hub-ocean.jpg) | ![Minimal theme](screenshots/hub-minimal.jpg) |
+| ![City Skyline theme](screenshots/hub-city-skyline.jpg?v=20261212b) | ![Aurora theme](screenshots/hub-aurora.jpg?v=20261212b) | ![Ocean theme](screenshots/hub-ocean.jpg?v=20261212b) | ![Minimal theme](screenshots/hub-minimal.jpg?v=20261212b) |
 
 All 15 themes: Sakura, Golden Field, **Football** (default), Meadow, City Skyline, Night, Dawn, Ocean, Forest, Aurora, Sand, Rain, Marble, Lavender and **Minimal**. Theme images are AI-generated; Minimal is pure CSS.
 
