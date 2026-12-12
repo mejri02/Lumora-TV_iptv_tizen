@@ -2,7 +2,7 @@
 
 **A fast IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer) — version 5.1.8.**
 
-![Lumora Home — Football theme](screenshots/hub-football.jpg)
+![Lumora Home — Meadow theme](screenshots/hub-meadow.jpg)
 
 > **Player only.** Lumora provides no streams, channels or playlists of its own. You enter your own Xtream Codes, Stalker Portal or M3U account and it plays what your provider gives you.
 
@@ -16,7 +16,7 @@ On launch, the Lumora mark breathes with a soft glow while the `LUMORA` wordmark
 
 ## In-app animation
 
-With **Animations** enabled (**Settings → Performance → Animations**), the interface moves with the remote: focus glides across the Home tiles, lists follow the cursor as it moves, screens fade into each other, and match rows glide under the cursor.
+With **Animations** enabled (**Settings → Performance → Animations**), the interface moves with the remote: focus glides across the Home tiles, theme backgrounds cross-fade, lists follow the cursor as it moves, screens fade into each other, and match rows glide under the cursor. Holding an arrow key starts repeating after a short, comfortable delay, so long lists stay easy to travel without overshooting.
 
 ![Home — focus glides across tiles](screenshots/anim-hub-focus.gif)
 
@@ -30,34 +30,55 @@ With **Animations** enabled (**Settings → Performance → Animations**), the i
 
 ## ✨ Highlights
 
-- **Shaka Player** — HLS and DASH play through `AVPlay → Shaka → native`. TS/FLV use AVPlay → mpegts.js → native.
-- **Matches** — live scores and fixtures powered by 365Scores, with a **Tomorrow** tab, reminders that auto-zap to the match, and **Where to Watch** (exact 365Scores broadcast channels matched to your provider's channels). Match times follow the TV's own clock.
-- **No-posters mode** — text-only lists for slower TVs or metered connections (Settings → Performance).
-- **Watched & in-progress marks** — watched movies/episodes get a green ✓, unfinished ones show `▶ time (%)` with a progress bar, and each series header shows `✓ x/y`.
-- **Performance section** — Light mode, animations, prebuffer next channel, background library refresh.
-- **Hide / Move** — 🟢 Green hides an item (with restore), ⏸ Pause reorders the focused category or item.
-- **Section tabs + Go to menu** — Live TV / Movies / Series tabs, and a Go to menu (STOP key) for quick jumps.
+- **Instant entry** — Lumora opens straight into the interface from cache and refreshes your libraries quietly in the background, even with several servers added. A slow or unreachable server never holds the Home screen hostage.
+- **Playback that finds a way** — HLS/DASH play through AVPlay → Shaka → native; TS/FLV through AVPlay → mpegts.js → native. If your chosen engine cannot play a channel, Lumora automatically tries the others and remembers the engine and format that worked, so the next visit starts in the right place.
+- **Live TV action pills** — under the side preview, one press adds the channel to Favourites or to one of your own lists, without leaving the channel list.
+- **Matches** — live football scores and fixtures powered by 365Scores, with **Live now / Today / Yesterday** tabs, reminders that auto-zap to the match, and **Where to Watch** for the countries you choose (exact 365Scores broadcast channels matched to your provider's channels — nothing is guessed). Match times follow the TV's own clock.
+- **15 calm themes** — Sakura, Golden Field, Football, Meadow, City Skyline, Night, Dawn, Ocean, Forest, Aurora, Sand, Rain, Marble, Lavender and Minimal. The whole interface follows the theme's colours; Minimal is a pure-CSS sky-blue glow with no picture at all.
+- **Profiles** — up to 8 family profiles, each with its own favourites, lists, order and watch history, with an optional PIN.
+- **Favourites & My Lists** — two full views you flip between with ◀ ▶, plus custom lists you build yourself.
+- **Settings always one press away** — a Settings pill with a gear sits in the top bar on every screen, for remotes without colour or MENU keys.
+- **Stalker made simple** — opening a Stalker source shows one screen with both QR codes: download the phone app, then scan to link it. The moment linking succeeds, the page disappears by itself and Stalker opens.
+- **No-posters mode and Light mode** — text-only lists and a lighter interface for slower TVs or metered connections.
 - **Crash reporting with consent** — if the app crashes, it asks before sending a redacted report as a GitHub issue.
-- **15 themes**, including the plain **Minimal** theme, with **Football as the first-install default**. All theme images are AI-generated.
-- **TV-local match times** — kickoffs are shown in the TV's own timezone.
 
 ---
 
 ## Screenshots
 
-All screenshots below are real captures of the app running on the TV engine (Chromium 63).
+Captures of the current interface (Arabic, right-to-left) with demo library data.
 
-### Matches — live scores, Tomorrow tab, Where to Watch
+### Live TV — preview, programme panel and action pills
+
+![Live TV with side preview and Favourite / Add-to-list pills](screenshots/live-tv.jpg)
+
+### Matches — Live now, Today, Yesterday and Where to Watch
 
 ![Matches screen](screenshots/matches.jpg)
 
-### Movies — TMDB posters, ratings, details
+### Movies — poster grid and details
 
 ![Movies grid](screenshots/movies.jpg)
 
-### Series — episode stills, watched count
+### Series — seasons and episodes
 
-![Series seasons screen](screenshots/series.jpg)
+![Series screen](screenshots/series.jpg)
+
+### Favourites and My Lists
+
+![Favourites and My Lists tabs](screenshots/favourites.jpg)
+
+### Settings
+
+![Settings screen](screenshots/settings.jpg)
+
+### Stalker — download and link the phone app from one screen
+
+![Stalker screen with download and pairing QR codes](screenshots/stalker-qr.jpg)
+
+### Home in English
+
+![Lumora Home in English](screenshots/hub-english.jpg)
 
 ---
 
@@ -66,9 +87,9 @@ All screenshots below are real captures of the app running on the TV engine (Chr
 ### Watching
 
 - **Live TV, Movies and Series** from Xtream Codes, Stalker Portal (MAC) or M3U playlists.
-- **Adaptive playback** — HLS/DASH: AVPlay → Shaka → native; TS/FLV: AVPlay → mpegts.js → native. Automatic format detection — streams always play in Auto format.
+- **Adaptive playback** — HLS/DASH: AVPlay → Shaka → native; TS/FLV: AVPlay → mpegts.js → native. Automatic format detection — streams always play in Auto format. Your engine choice in Settings is where playback starts; if that engine cannot play a channel, Lumora tries the others automatically and remembers what worked for that channel.
 - **Fast zapping** and **prebuffer next channel** for near-instant channel changes.
-- **Live preview** in the channel list (Quick panel), **mini player** when browsing.
+- **Live preview** beside the channel list — first OK previews, second OK goes full screen — with **★ Favourite** and **＋ Add to list** pills under the preview, reached with one arrow press from any row.
 - **Channel numbers** — type a number to jump straight to a channel; `0` returns to the last channel.
 - **Sleep timer** — 15 / 30 / 60 / 90 / 120 minutes.
 - **Subtitles** — OpenSubtitles search, subtitle URL, per-source delay, size setting, automatic audio/subtitle language.
@@ -76,7 +97,8 @@ All screenshots below are real captures of the app running on the TV engine (Chr
 
 ### Library
 
-- **Favorites**, **Continue Watching** and **Recently watched** on the Home screen.
+- **Favourites and My Lists** as two full views flipped with ◀ ▶, custom lists, **Continue Watching** and **Recently watched** on the Home screen.
+- **Profiles** — up to 8, each with its own favourites, lists, order and watch history, optional PIN.
 - **Watched ✓ / in-progress ▶** marks everywhere, with a per-series `✓ x/y` count.
 - **Hide** items you don't want (restorable) and **Move** categories or items into your own order.
 - **Search** within each section, **sort** options, **clean channel names**, adult filter.
@@ -85,9 +107,9 @@ All screenshots below are real captures of the app running on the TV engine (Chr
 
 ### Matches
 
-- Live scores, today's fixtures and **tomorrow's fixtures** (Tomorrow tab, fetched on demand).
+- Live scores with **Live now / Today / Yesterday** tabs.
 - **Reminders** — set one on a match and the app zaps to it automatically at kickoff.
-- **Where to Watch** — shows the exact channels broadcasting the match (from 365Scores), matched against your provider's channels. If 365Scores names no channel, it stays empty — nothing is guessed.
+- **Where to Watch** — pick your countries in Settings → Sports, and Lumora shows the exact channels broadcasting the match in those countries (from 365Scores), matched against your provider's channels. If 365Scores names no channel, it stays empty — nothing is guessed.
 - **My Teams / favourite teams**, leagues filter, calendar view.
 - Match detail with a venue photo behind the scoreboard.
 - Times are shown in the **TV's own timezone**.
@@ -102,8 +124,8 @@ All screenshots below are real captures of the app running on the TV engine (Chr
 
 ### Personalisation
 
-- **15 themes** — Web Guard, Sakura, Night Guard, Golden Warrior, Football, Sunny Birds, Warriors Trio, Neon Mask, City Skyline, Shadow Hunter, Shadow Legion, Cosmic Ring, Neon City, Cursed Flames and Minimal. The whole interface (browser and player) follows the theme's colours.
-- **Football is the first-install default**; Minimal is a plain, picture-free theme for a calmer look.
+- **15 calm themes** — Sakura, Golden Field, Football, Meadow, City Skyline, Night, Dawn, Ocean, Forest, Aurora, Sand, Rain, Marble, Lavender and Minimal. The whole interface (browser and player) follows the theme's colours.
+- **Football is the first-install default**; Minimal is a picture-free sky-blue CSS glow with a white core, drawn entirely in code.
 - **All theme images are AI-generated.**
 - **Custom wallpapers** — send any photo from your phone via the Connect page (QR code on the TV) and it becomes the app background.
 - **4 languages** — English, العربية, Français, Español.
@@ -119,13 +141,15 @@ All screenshots below are real captures of the app running on the TV engine (Chr
 
 ## 🎨 Themes
 
-| Football (default) | Minimal | Sakura | Night Guard |
-|---|---|---|---|
-| ![Football theme](screenshots/hub-football.jpg) | ![Minimal theme](screenshots/hub-minimal.jpg) | ![Sakura theme](screenshots/hub-sakura.jpg) | ![Night Guard theme](screenshots/hub-nightguard.jpg) |
-| Golden Warrior | Warriors Trio | City Skyline | Cosmic Ring |
-| ![Golden Warrior theme](screenshots/hub-golden-warrior.jpg) | ![Warriors Trio theme](screenshots/hub-warriors-trio.jpg) | ![City Skyline theme](screenshots/hub-skyline.jpg) | ![Cosmic Ring theme](screenshots/hub-cosmic-ring.jpg) |
+![Theme picker with all 15 themes](screenshots/themes-picker.jpg)
 
-All 15 themes: Web Guard, Sakura, Night Guard, Golden Warrior, **Football** (default), Sunny Birds, Warriors Trio, Neon Mask, City Skyline, Shadow Hunter, Shadow Legion, Cosmic Ring, Neon City, Cursed Flames, **Minimal**. All theme images are AI-generated.
+| Meadow | Football (default) | Sakura | Golden Field |
+|---|---|---|---|
+| ![Meadow theme](screenshots/hub-meadow.jpg) | ![Football theme](screenshots/hub-football.jpg) | ![Sakura theme](screenshots/hub-sakura.jpg) | ![Golden Field theme](screenshots/hub-golden-field.jpg) |
+| City Skyline | Aurora | Ocean | Minimal |
+| ![City Skyline theme](screenshots/hub-city-skyline.jpg) | ![Aurora theme](screenshots/hub-aurora.jpg) | ![Ocean theme](screenshots/hub-ocean.jpg) | ![Minimal theme](screenshots/hub-minimal.jpg) |
+
+All 15 themes: Sakura, Golden Field, **Football** (default), Meadow, City Skyline, Night, Dawn, Ocean, Forest, Aurora, Sand, Rain, Marble, Lavender and **Minimal**. Theme images are AI-generated; Minimal is pure CSS.
 
 ---
 
@@ -188,7 +212,7 @@ Enter URLs from your phone instead — use **Link phone** (Home screen) or the *
 
 1. Install LumoraBridge on your Android phone.
 2. Put the phone and the TV on the **same Wi-Fi network or hotspot**.
-3. On the TV, open **Link phone** (Home screen) and scan the QR code with LumoraBridge (**Scan TV QR**), or add the TV by code. One QR code pairs the phone — the pairing secret itself never travels over the network; only signed messages do.
+3. On the TV, open **Link phone** (Home screen) and scan the QR code with LumoraBridge (**Scan TV QR**), or add the TV by code. Opening a Stalker source shows the same pairing QR beside the download QR — scan it and the page disappears by itself as Stalker opens. One QR code pairs the phone — the pairing secret itself never travels over the network; only signed messages do.
 4. Once linked, the TV learns the phone's bridge address automatically — no IP address to type.
 
 ### What it does
@@ -212,13 +236,13 @@ Enter URLs from your phone instead — use **Link phone** (Home screen) or the *
 | **▲ ▼ ◀ ▶** | Navigate |
 | **OK** | Open / Play (press again in the list for full screen) |
 | **Back ↩** | Go back / Exit |
-| 🟢 **Green** | Hide item (browse) |
+| 🟢 **Green** | Add to list (browse) · Hide (inside a list) |
 | 🟡 **Yellow** | Favorite (browse) · Sources (Home) |
 | 🔵 **Blue** | Search (browse) |
-| 🔴 **Red** | Refresh |
+| 🔴 **Red** | Refresh · Clear library asks for confirmation first |
 | ⏸ **Pause** | Move category / item (browse) |
 | **■ Stop** | Go to menu |
-| **MENU** | Quick menu · Settings (Home) |
+| **MENU** | Quick menu · Settings (Home) — or use the Settings pill in the top bar |
 | **INFO** | Lock category |
 | **0 – 9** | Jump to a channel number · **0** last channel |
 | **CH ▲ ▼** | Zap channels |
@@ -234,11 +258,13 @@ Settings are organised as collapsible sections — open a section to see its row
 
 | Section | Options |
 |---|---|
+| **Profiles** | Switch, add and manage up to 8 profiles (optional PIN) |
 | **Phone** | Pair with code, link a phone |
 | **Appearance** | Language, theme, clock, animations |
 | **Performance** | Light mode, animations, prebuffer next channel, refresh library in background, No-posters mode |
-| **Playback** | Picture size, player engine (Automatic / AVPlay / HTML5-Shaka / MPEG-TS only), buffer mode, fast zapping, resume, auto-next, skip step (3 / 5 / 10 / 20 / 30 s), info-bar duration, reconnect attempts, live preview, sleep timer, subtitle/audio language |
+| **Playback** | Picture size, player engine (Automatic / AVPlay / HTML5-Shaka / MPEG-TS first — other engines are tried automatically if needed), buffer mode, fast zapping, resume, auto-next, skip step (3 / 5 / 10 / 20 / 30 s), info-bar duration, reconnect attempts, live preview, sleep timer, subtitle/audio language |
 | **Guide** | EPG days (1 / 2 / 3 / 5 / 7), Stalker time zone |
+| **Sports** | Video summary language, proxy, leagues, Where to Watch countries |
 | **Library** | Sort order, clean names, adult filter, open last source, reopen last channel, auto-refresh, cache lifetime, TMDB API key |
 | **Trakt** | Client ID, Client Secret, Connect, Sync watched, Disconnect |
 | **Security** | Parental lock, locked categories, PIN |
