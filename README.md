@@ -1,6 +1,8 @@
 # Lumora TV
 
-**A fast, elegant IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer) — version 5.1.9.**
+**A fast, elegant IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer).**
+
+> **Coming in version 5.2.0:** the new gold-and-navy interface shown on this page is adopted as the next Lumora release, **5.2.0**. It is not published yet — the download below is still the current published release, **v5.1.9**, until 5.2.0 is released.
 
 Lumora brings your own Live TV, Movies and Series together in a refined gold-and-navy interface built for the remote: a cinematic Hub, a football-first Sports section, streaming-service rows matched from your own catalog, family profiles with PIN, a dedicated Kids Quest, and global search across everything you have added.
 
@@ -8,7 +10,7 @@ Lumora brings your own Live TV, Movies and Series together in a refined gold-and
 
 > **Player only.** Lumora provides no streams, channels or playlists of its own. You enter your own Xtream Codes, Stalker Portal or M3U account, and Lumora plays what your provider gives you. Only use it with content you have the right to watch.
 
-**Download:** [Latest release (v5.1.9)](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) · **Install:** [Apps2Samsung](https://apps2samsung.com/) · **Phone companion:** LumoraBridge, included in the same release
+**Download (current published release, v5.1.9):** [Latest release](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) · **Install:** [Apps2Samsung](https://apps2samsung.com/) · **Phone companion:** LumoraBridge, included in the same release
 
 ---
 
@@ -39,7 +41,7 @@ The interface is designed around one-press steps: a persistent sidebar, clear fo
 
 ## Screenshots
 
-<small>Screenshots were captured in an emulator with sample data; your own library, artwork and channels will appear in their place.</small>
+<small>Screenshots show the upcoming 5.2.0 interface, captured in an emulator with sample data; your own library, artwork and channels will appear in their place.</small>
 
 ### Hub — sidebar, football hero and discovery rows
 
