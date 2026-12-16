@@ -4,7 +4,7 @@
 
 > **Coming in version 5.2.0:** the new gold-and-navy interface shown on this page is adopted as the next Lumora release, **5.2.0**. It is not published yet — the download below is still the current published release, **v5.1.9**, until 5.2.0 is released.
 
-Lumora brings your own Live TV, Movies and Series together in a refined gold-and-navy interface built for the remote: a cinematic Hub, a football-first Sports section, streaming-service rows matched from your own catalog, family profiles with PIN, a dedicated Kids Quest, and global search across everything you have added.
+Lumora brings your own Live TV, Movies and Series together in a refined gold-and-navy interface built for the remote: a cinematic Hub with a football hero and live match-results panel, Search by mood, streaming-service hubs matched from your own catalog, family profiles with PIN, a dedicated Kids Quest, and global search across everything you have added.
 
 ![Lumora Hub](screenshots/hub.jpg)
 
@@ -25,14 +25,14 @@ The interface is designed around one-press steps: a persistent sidebar, clear fo
 ## Highlights
 
 - **Sources → Profiles → Server** — choose a saved source, pick who is watching, and enter that server as that profile. Every server choice passes through the profile screen, so favourites, lists, history and settings always belong to the right person.
-- **A cinematic Hub** — sidebar navigation, a football hero, Trending, Streaming Services, For You and Live Matches rows, all built from your own catalog and live match data.
+- **A cinematic Hub** — a seamless sidebar that fades into the screen, a full-bleed football hero with the live match-results panel on it, **Search by mood** at the top, one row of Streaming Hubs with each service's own logo, rich For You cards, and shortcuts to Recent channels, Top rated, Smart lists and Reminders.
 - **Football-first Sports** — live scores, fixtures and results for football only, with **Where to Watch** showing the broadcast channels for your chosen countries, matched against the channels in your own catalog.
 - **Streaming Services and Smart Picks** — browse your Movies and Series grouped by streaming platform, plus personalised picks drawn from your catalog and viewing.
 - **Kids Quest** — a contained, PIN-protected space for children with age-appropriate channels, movies and cartoons, and a PIN-only exit back to the profiles.
 - **Profiles with PIN** — separate favourites, lists, order and watch history for each member of the household, with an optional PIN per profile.
 - **Global search** — one search across Live TV, Movies and Series in the current server.
 - **Stalker that adapts** — User-Agent presets with automatic selection, a remembered "winner" identity per account, bridge relay through your phone when a portal refuses direct playback, and built-in diagnostics.
-- **Dual subtitles** — show two subtitle tracks at once, for example your language alongside the original.
+- **Dual subtitles and automatic subtitle sync** — show two subtitle tracks at once, and let Lumora align an external subtitle to the dialogue automatically (on by default, can be switched off; manual ± delay stays available).
 - **Watch with a friend** — watch the same title in sync with someone else, each from your own account.
 - **Phone in your hand** — QR account entry, backup and restore, and TvLink phone remote control through the LumoraBridge companion app.
 - **Four languages** — Arabic (full right-to-left layout), English, French and Spanish.
@@ -43,7 +43,7 @@ The interface is designed around one-press steps: a persistent sidebar, clear fo
 
 <small>Screenshots show the upcoming 5.2.0 interface, captured in an emulator with sample data; your own library, artwork and channels will appear in their place.</small>
 
-### Hub — sidebar, football hero and discovery rows
+### Hub — seamless sidebar, football hero, match results, Streaming Hubs, For You and shortcuts
 
 ![Hub](screenshots/hub.jpg)
 
@@ -51,9 +51,17 @@ The interface is designed around one-press steps: a persistent sidebar, clear fo
 
 ![Live TV](screenshots/live.jpg)
 
-### Movies — poster grid and details
+### Movies — banner poster grid and details
 
 ![Movies](screenshots/movies.jpg)
+
+### Series — banner poster grid and details
+
+![Series](screenshots/series.jpg)
+
+### Sources — the All accounts banner
+
+![Sources](screenshots/sources.jpg)
 
 ### Sports — football, live and upcoming
 
@@ -88,11 +96,13 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 
 ### Hub and discovery
 
-- **Sidebar navigation** to Hub, Live TV, Movies, Series, Sports, Guide, Favourites, Kids Quest, Settings and your profile — reachable from anywhere, with no reliance on colour keys.
-- **Football hero** — the featured match is always football: a live or upcoming match from a major league with its broadcast channels, falling back to a notable match from the same week with its date and time when no major match is on today.
-- **Trending** rows for popular Movies and Series, **Streaming Services** rows grouped by platform, a personalised **For You** row, and **Live Matches** to close the Hub.
-- **Smart Picks** — recommendations selected from your own catalog.
-- **Continue Watching, Favourites and My Lists** — resume where you left off, keep favourites, and build your own custom lists per profile.
+- **Seamless sidebar navigation** to Hub, Live TV, Movies, Series, Sports, Guide, Favourites, Continue, Kids Quest, Settings and your profile — one uniform piece that fades into the screen, reachable from anywhere, with no reliance on colour keys.
+- **Football hero with match results** — the featured match is always football: a live or upcoming match from a major league with its broadcast channel badge, falling back to a notable match from the same week with its date and time when no major match is on today. The live **match-results panel** sits on the hero itself, with full team names.
+- **Search by mood** at the top of the Hub — make me laugh, make me cry, thrill, scare, romance, family night, bend my mind, crime — matched in three layers (TMDB genre, mood keywords in four languages, rating/year floors) from your own catalog.
+- **Streaming Hubs** in one row — Smart Picks plus each service with its own original logo — and rich **For You** cards: Cinema Tonight, Top 10 Today, New Episodes, Weekly Stats and Surprise Me.
+- **Your shortcuts** — Recent channels, **Top rated** by weighted TMDB rating and votes, **Smart lists** that build themselves from your conditions, and Reminders.
+- **All accounts** — with two or more sources, one gold banner merges every account into a single library: one card per title with backup copies from the other accounts.
+- **Continue Watching, Favourites and My Lists** — resume where you left off, keep favourites, and build your own custom lists per profile. A traceless **Guest** profile sits beside Kids Quest in its own row.
 - The whole LUMORA orbit logo, a simple clock, and a consistent gold-and-navy design on every screen.
 
 ### Live TV, Movies and Series
@@ -103,7 +113,7 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 - **Channel numbers** — type a number to jump straight to a channel; `0` returns to the last channel. Fast zapping with CH ▲ ▼.
 - **Movies and Series details** with posters, descriptions, ratings and year from [TMDB](https://www.themoviedb.org/), seasons and episodes with watched and in-progress marks, resume, and auto-next episode.
 - **Adaptive playback** — HLS/DASH through AVPlay, Shaka Player and native playback; TS/FLV through AVPlay, mpegts.js and native playback. If one engine cannot play a channel, Lumora tries the others automatically and remembers what worked.
-- **Subtitles and audio** — embedded track selection, OpenSubtitles search, subtitle delay and size, automatic audio/subtitle language, and **dual subtitles** showing two tracks at once.
+- **Subtitles and audio** — embedded track selection, OpenSubtitles search, subtitle delay and size, automatic audio/subtitle language, **dual subtitles** showing two tracks at once, and **automatic subtitle sync** that aligns an external subtitle to the dialogue (on by default, can be switched off).
 - **Watch with a friend** — synchronised playback of the same title with another viewer, each using their own account.
 - Sleep timer, configurable skip step, picture size and an in-player quick panel for subtitles, audio and playback options.
 
