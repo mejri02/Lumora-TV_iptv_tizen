@@ -2,7 +2,7 @@
 
 **A fast, elegant IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer).**
 
-> **Coming in version 5.2.0:** the new gold-and-navy interface shown on this page is adopted as the next Lumora release, **5.2.0**. It is not published yet — the download below is still the current published release, **v5.1.9**, until 5.2.0 is released.
+> **New in version 5.2.0:** a completely new gold-and-navy interface, and Stalker now works end to end — automatic User-Agent selection, a remembered identity per portal, and stream relay through the phone bridge when a portal refuses direct playback. See the release notes for the full list.
 
 Lumora brings your own Live TV, Movies and Series together in a refined gold-and-navy interface built for the remote: a cinematic Hub with a football hero and live match-results panel, Search by mood, streaming-service hubs matched from your own catalog, family profiles with PIN, a dedicated Kids Quest, and global search across everything you have added.
 
@@ -10,7 +10,7 @@ Lumora brings your own Live TV, Movies and Series together in a refined gold-and
 
 > **Player only.** Lumora provides no streams, channels or playlists of its own. You enter your own Xtream Codes, Stalker Portal or M3U account, and Lumora plays what your provider gives you. Only use it with content you have the right to watch.
 
-**Download (current published release, v5.1.9):** [Latest release](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) · **Install:** [Apps2Samsung](https://apps2samsung.com/) · **Phone companion:** LumoraBridge, included in the same release
+**Download (current release, v5.2.0):** [Latest release](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) · **Install:** [Apps2Samsung](https://apps2samsung.com/) · **Phone companion:** LumoraBridge, included in the same release
 
 ---
 
@@ -41,7 +41,7 @@ The interface is designed around one-press steps: a persistent sidebar, clear fo
 
 ## Screenshots
 
-<small>Screenshots show the upcoming 5.2.0 interface, captured in an emulator with sample data; your own library, artwork and channels will appear in their place.</small>
+<small>Screenshots show the 5.2.0 interface, captured in an emulator with sample data; your own library, artwork and channels will appear in their place.</small>
 
 ### Hub — seamless sidebar, football hero, match results, Streaming Hubs, For You and shortcuts
 
@@ -213,7 +213,7 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 
 ## LumoraBridge — the phone companion
 
-**LumoraBridge** is the Android companion app for Lumora TV. It is the TvLink phone remote, the bridge to Stalker portals, and the easiest way to send accounts, photos and backups to the TV. Download it from the [Releases page](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) alongside the TV app (`LumoraBridge-1.0.0-debug.apk`).
+**LumoraBridge** is the Android companion app for Lumora TV. It is the TvLink phone remote, the bridge to Stalker portals, and the easiest way to send accounts, photos and backups to the TV. Download it from the [Releases page](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) alongside the TV app (`LumoraBridge-1.0.4-debug.apk`).
 
 ### Link the phone to the TV
 
