@@ -283,7 +283,7 @@ Full guide and options: see the [proxy repo's README](https://github.com/mejri02
 
 ## License
 
-Released under the [GNU General Public License v3.0](https://github.com/mejri02/Lumora-TV_iptv_tizen/blob/main/LICENSE).
+Copyright (C) 2026 Saddem Mejri. Released under the [GNU General Public License v3.0](https://github.com/mejri02/Lumora-TV_iptv_tizen/blob/main/LICENSE).
 
 ---
 
