@@ -1,5 +1,8 @@
 # Lumora TV
 
+<p align="center"><a href="https://github.com/sponsors/mejri02"><img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F%20Support%20Lumora%20if%20it%20helped%20you-GitHub%20Sponsors-ea4aaa?style=for-the-badge" alt="Support Lumora if it helped you"></a></p>
+
+
 **A fast, elegant IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer).**
 
 > **New in version 5.2.0:** a completely new gold-and-navy interface, and Stalker now works end to end — automatic User-Agent selection, a remembered identity per portal, and stream relay through the phone bridge when a portal refuses direct playback. See the release notes for the full list.
