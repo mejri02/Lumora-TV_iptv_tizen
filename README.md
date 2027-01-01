@@ -5,36 +5,30 @@
 
 **A fast, elegant IPTV player for Samsung Smart TVs (Tizen 5.0+, 2019 and newer).**
 
-> **New in version 5.2.0:** a completely new gold-and-navy interface, and Stalker now works end to end — automatic User-Agent selection, a remembered identity per portal, and stream relay through the phone bridge when a portal refuses direct playback. See the release notes for the full list.
+> **New in version 5.2.11:** a lighter, faster Hub with large Live TV, Movies, Series, Sports and Playlist cards and Platforms in the sidebar; Movies and Series load completely once — with progress, percentage and remaining time — then browse from saved disk blocks without reloading on every entry; safer cache saving on internal storage and USB; and Light mode now stays on permanently after a first startup crash on weaker TVs. See the release notes for the full list.
 
-Lumora brings your own Live TV, Movies and Series together in a refined gold-and-navy interface built for the remote: a cinematic Hub with a football hero and live match-results panel, Search by mood, streaming-service hubs matched from your own catalog, family profiles with PIN, a dedicated Kids Quest, and global search across everything you have added.
+Lumora brings your own Live TV, Movies and Series together in a refined gold-and-navy interface built for the remote: a light Hub with large section cards that opens fast and does no heavy work in the background, Platforms matched from your own catalog, family profiles with PIN, a dedicated Kids Quest, all-sports coverage, and global search across everything you have added.
 
 ![Lumora Hub](screenshots/hub.jpg)
 
 > **Player only.** Lumora provides no streams, channels or playlists of its own. You enter your own Xtream Codes, Stalker Portal or M3U account, and Lumora plays what your provider gives you. Only use it with content you have the right to watch.
 
-**Download (current release, v5.2.0):** [Latest release](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) · **Install:** [Apps2Samsung](https://apps2samsung.com/) · **Phone companion:** LumoraBridge, included in the same release
-
----
-
-## In motion
-
-![Lumora interface animation](screenshots/animation.gif)
-
-The interface is designed around one-press steps: a persistent sidebar, clear focus, logical arrow movement between the sidebar and every row, and a return to exactly where you were when you come back from a detail screen, the player or a menu.
+**Download (current release, v5.2.11):** [Latest release](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) · **Install:** [Apps2Samsung](https://apps2samsung.com/) · Install over the previous version and keep your data — do not delete the old version or clear its data.
 
 ---
 
 ## Highlights
 
 - **Sources → Profiles → Server** — choose a saved source, pick who is watching, and enter that server as that profile. Every server choice passes through the profile screen, so favourites, lists, history and settings always belong to the right person.
-- **A cinematic Hub** — a seamless sidebar that fades into the screen, a full-bleed football hero with the live match-results panel on it, **Search by mood** at the top, one row of Streaming Hubs with each service's own logo, rich For You cards, and shortcuts to Recent channels, Top rated, Smart lists and Reminders.
-- **Football-first Sports** — live scores, fixtures and results for football only, with **Where to Watch** showing the broadcast channels for your chosen countries, matched against the channels in your own catalog.
-- **Streaming Services and Smart Picks** — browse your Movies and Series grouped by streaming platform, plus personalised picks drawn from your catalog and viewing.
+- **A light, fast Hub** — five large cards (Live TV, Movies, Series, Sports, Playlist) on Lumora's gold-and-navy background, with Guide, Search, Favourites, Continue, Platforms, Kids, Change server, Settings and Profile in the sidebar. Nothing heavy loads behind the Hub: a section loads only when you press it, and the cursor starts on Live TV.
+- **All-sports Sports** — live scores, fixtures and results across sports, with **Where to Watch** showing the broadcast channels for your chosen countries, matched against the channels in your own catalog.
+- **Platforms** — browse your Movies and Series grouped by streaming platform, matched from your own catalog.
 - **Kids Quest** — a contained, PIN-protected space for children with age-appropriate channels, movies and cartoons, and a PIN-only exit back to the profiles.
 - **Profiles with PIN** — separate favourites, lists, order and watch history for each member of the household, with an optional PIN per profile.
 - **Global search** — one search across Live TV, Movies and Series in the current server.
-- **Stalker that adapts** — User-Agent presets with automatic selection, a remembered "winner" identity per account, bridge relay through your phone when a portal refuses direct playback, and built-in diagnostics.
+- **Load once, then browse from disk** — an incomplete Movies or Series section loads completely once, showing progress, percentage, elapsed and approximate remaining time, and opens when complete and saved. Later entries read saved disk blocks in small windows, so even very large catalogs reopen without downloading again and without keeping the whole list in memory.
+- **Built for weaker TVs** — cache can live on internal storage (one account) or a USB drive (up to three accounts), saving waits for a USB drive that is still becoming ready instead of failing, and if the app ever crashes during startup, Light mode switches on permanently until you turn it off in Settings.
+- **Stalker that adapts** — User-Agent presets with automatic selection, a remembered "winner" identity per account, and a built-in local helper, so no external phone bridge is needed.
 - **Dual subtitles and automatic subtitle sync** — show two subtitle tracks at once, and let Lumora align an external subtitle to the dialogue automatically (on by default, can be switched off; manual ± delay stays available).
 - **Watch with a friend** — watch the same title in sync with someone else, each from your own account.
 - **Phone in your hand** — QR account entry, backup and restore, and TvLink phone remote control through the LumoraBridge companion app.
@@ -44,43 +38,15 @@ The interface is designed around one-press steps: a persistent sidebar, clear fo
 
 ## Screenshots
 
-<small>Screenshots show the 5.2.0 interface, captured in an emulator with sample data; your own library, artwork and channels will appear in their place.</small>
+<small>Screenshots of the new Hub in 5.2.11, captured in an emulator with sample data. Your own account status will appear in place of the sample.</small>
 
-### Hub — seamless sidebar, football hero, match results, Streaming Hubs, For You and shortcuts
+### Hub — large section cards, sidebar and hint buttons, cursor on Live TV
 
 ![Hub](screenshots/hub.jpg)
 
-### Live TV — channel list with preview
+### Hub in Arabic — full right-to-left layout
 
-![Live TV](screenshots/live.jpg)
-
-### Movies — banner poster grid and details
-
-![Movies](screenshots/movies.jpg)
-
-### Series — banner poster grid and details
-
-![Series](screenshots/series.jpg)
-
-### Sources — the All accounts banner
-
-![Sources](screenshots/sources.jpg)
-
-### Sports — football, live and upcoming
-
-![Sports](screenshots/sports.jpg)
-
-### Streaming Services — platforms from your catalog
-
-![Streaming Services](screenshots/platforms.jpg)
-
-### Profiles — who is watching
-
-![Profiles](screenshots/profiles.jpg)
-
-### Kids Quest — a safe space for children
-
-![Kids Quest](screenshots/kids.jpg)
+![Hub in Arabic](screenshots/hub-ar.jpg)
 
 ---
 
@@ -99,14 +65,10 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 
 ### Hub and discovery
 
-- **Seamless sidebar navigation** to Hub, Live TV, Movies, Series, Sports, Guide, Favourites, Continue, Kids Quest, Settings and your profile — one uniform piece that fades into the screen, reachable from anywhere, with no reliance on colour keys.
-- **Football hero with match results** — the featured match is always football: a live or upcoming match from a major league with its broadcast channel badge, falling back to a notable match from the same week with its date and time when no major match is on today. The live **match-results panel** sits on the hero itself, with full team names.
-- **Search by mood** at the top of the Hub — make me laugh, make me cry, thrill, scare, romance, family night, bend my mind, crime — matched in three layers (TMDB genre, mood keywords in four languages, rating/year floors) from your own catalog.
-- **Streaming Hubs** in one row — Smart Picks plus each service with its own original logo — and rich **For You** cards: Cinema Tonight, Top 10 Today, New Episodes, Weekly Stats and Surprise Me.
-- **Your shortcuts** — Recent channels, **Top rated** by weighted TMDB rating and votes, **Smart lists** that build themselves from your conditions, and Reminders.
+- **Light Hub** — five large cards for Live TV, Movies, Series, Sports and Playlist, with the cursor starting on Live TV, on Lumora's gold-and-navy background. The Hub does no catalog discovery and loads no section in the background, so it opens fast and the remote stays responsive; hint buttons sit at the bottom with no bar behind them.
+- **Sidebar** — Guide, Search, Favourites, Continue, Platforms, Kids, Change server, Settings and Profile, with nothing duplicated from the Hub cards. Platforms opens a light grid of streaming services matched from your own catalog; a platform's content loads only when you open it.
+- **Continue Watching, Favourites and My Lists** — resume where you left off, keep favourites, and build your own custom lists per profile. A traceless **Guest** profile is available beside the family profiles.
 - **All accounts** — with two or more sources, one gold banner merges every account into a single library: one card per title with backup copies from the other accounts.
-- **Continue Watching, Favourites and My Lists** — resume where you left off, keep favourites, and build your own custom lists per profile. A traceless **Guest** profile sits beside Kids Quest in its own row.
-- The whole LUMORA orbit logo, a simple clock, and a consistent gold-and-navy design on every screen.
 
 ### Live TV, Movies and Series
 
@@ -120,11 +82,18 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 - **Watch with a friend** — synchronised playback of the same title with another viewer, each using their own account.
 - Sleep timer, configurable skip step, picture size and an in-player quick panel for subtitles, audio and playback options.
 
-### Sports — football only
+### Sports — all sports
 
-- **Football only** — live scores, fixtures and results with **Live / Today / Tomorrow / Yesterday** views and league grouping and filtering.
+- **All sports** — live scores, fixtures and results with **Live / Today / Tomorrow / Yesterday** views and league grouping and filtering.
 - **Where to Watch** — broadcast information from 365Scores for the countries you choose, matched against the channels in your own catalog so you can jump straight to a channel you actually have.
 - **Reminders** that switch to the match at kickoff, favourite teams, and match details with venue and kickoff time in the TV's own timezone.
+
+### Performance and cache
+
+- **Full load once** — pressing an incomplete Movies or Series section loads it completely once, with a progress bar, percentage, item count, elapsed time and approximate remaining time, and opens it when loading and saving finish. Pressing Back returns to the Hub without cancelling; loading continues and saves in the background.
+- **Disk-window browsing** — saved sections are stored in small blocks with a light index. Re-entering reads only the visible window (a few blocks in memory), so categories, search, sorting and filters work on very large catalogs without downloading again or holding the whole list in RAM.
+- **Cache location** — internal TV storage keeps one account's cache; a USB drive keeps up to three. If the cache is set to USB and the drive is still becoming ready at startup, saving waits for it instead of failing, and a failed save says why instead of failing silently.
+- **Light mode** — for weaker TVs, Light mode reduces background work. If the app crashes during startup, Light mode is switched on permanently and stays on across restarts until you turn it off in Settings.
 
 ### Profiles and Kids Quest
 
@@ -140,9 +109,9 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 
 - **User-Agent presets** — Automatic, MAG, VLC, Chrome, IPTVSmartersPlayer, ExoPlayer, Lavf, Kodi, TiviMate, Smart STB or a custom value.
 - **Automatic winner memory** — in Automatic mode Lumora tries identities until one works for your portal and remembers the winner for that account, so an account that only works with a specific identity keeps working without manual setup.
-- **Bridge relay** — when a portal refuses direct playback from the TV, Lumora can relay the stream through the LumoraBridge app on your phone with the correct portal headers, and remembers which accounts need the relay.
+- **Built-in local helper** — Stalker runs through a helper inside the app, so no external phone bridge has to be installed or kept running.
 - **Diagnostics** — a clear, readable report of handshake, profile and stream results to show exactly where a portal succeeds or refuses.
-- Portal API calls go through a small proxy (see [Stalker portals and the Vercel proxy](#stalker-portals-and-the-vercel-proxy)); Xtream and M3U sources never need a proxy or a bridge.
+- Xtream and M3U sources never need a proxy or a bridge either.
 
 ### Phone, QR and backup
 
@@ -159,7 +128,7 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 
 ### Privacy
 
-- **No account data leaves the TV** except through features you enable, such as the Stalker proxy, the phone bridge or crash reporting.
+- **No account data leaves the TV** except through features you enable, such as phone linking or crash reporting. The public release contains no live diagnostic session and sends no diagnostic reports.
 - **Crash reporting asks first** — nothing is sent without your choice, and a sent report contains only the app version, TV model and redacted error lines, never account or stream details.
 
 ---
@@ -216,20 +185,18 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 
 ## LumoraBridge — the phone companion
 
-**LumoraBridge** is the Android companion app for Lumora TV. It is the TvLink phone remote, the bridge to Stalker portals, and the easiest way to send accounts, photos and backups to the TV. Download it from the [Releases page](https://github.com/mejri02/Lumora-TV_iptv_tizen/releases/latest) alongside the TV app (`LumoraBridge-1.0.4-debug.apk`).
+**LumoraBridge** is the optional Android companion app for Lumora TV: the TvLink phone remote and the easiest way to send accounts, photos and backups to the TV. It is not required for Stalker portals, which run through the app's built-in local helper.
 
 ### Link the phone to the TV
 
 1. Install LumoraBridge on your Android phone.
 2. Put the phone and the TV on the **same Wi-Fi network or hotspot**.
-3. On the TV, open the phone-linking screen and scan the QR code with LumoraBridge (**Scan TV QR**), or add the TV by code. Opening a Stalker source shows the same pairing QR beside the download QR — scan it and the page disappears by itself as Stalker opens.
-4. Once linked, the TV learns the phone's bridge address automatically — no IP address to type.
+3. On the TV, open the phone-linking screen and scan the QR code with LumoraBridge (**Scan TV QR**), or add the TV by code.
 
 ### What it does
 
 - **Remote control** — D-pad, system and transport keys, CH +/−, VOL +/−, digit keys, live text typing, and one-tap quick buttons for Sports, Guide, Movies and Series. A sleep timer is built in.
 - **Send accounts from the phone** — enter an Xtream, Stalker or M3U account once in the app and send it to the TV.
-- **Bridge for Stalker** — the phone relays Stalker portal calls, and streams that a portal refuses to play directly from the TV, with the correct portal headers.
 - **Send photos as wallpaper** — pick a photo on the phone and it becomes the TV background.
 - **Backup and restore** — back up the TV's settings to the phone and restore them later.
 - **TV online indicator, connection test and match alerts** for your favourite teams.
@@ -250,25 +217,6 @@ Switching server or profile is always a deliberate, visible step, and Back retur
 | **⏪ ⏯ ⏩** | Seek / pause (movies and series) |
 
 Every action is also available on screen, so Lumora works fully with simple remotes that have no colour or number keys.
-
----
-
-## Stalker portals and the Vercel proxy
-
-Stalker (MAC) portals need HTTP headers (`Cookie`, `Bearer` token, STB user-agent) that a TV browser cannot send, so Lumora sends the portal API calls through a small proxy. Only the portal API goes through it; video streams play directly from the TV, or through the LumoraBridge phone relay when a portal requires it. Xtream and M3U sources need neither.
-
-**You can host your own proxy for free on Vercel** — no coding, only the web dashboard. The ready-to-deploy proxy lives in its own repo: **[github.com/mejri02/lumora-stalker-proxy](https://github.com/mejri02/lumora-stalker-proxy)**.
-
-1. Open the [`lumora-stalker-proxy`](https://github.com/mejri02/lumora-stalker-proxy) repo and click **Fork** to copy it to your own GitHub account.
-2. Open [vercel.com](https://vercel.com/) and sign in with GitHub (free *Hobby* plan).
-3. **Add New… → Project** → pick your forked `lumora-stalker-proxy` repo → **Import**.
-4. Keep the defaults (Framework **Other**) → **Deploy**.
-5. Open `https://YOUR-PROJECT.vercel.app/api` — you should see `{"ok":true,"service":"lumora-stalker-proxy",…}`.
-6. In Lumora: **Add source → Stalker portal** → enter the portal URL and MAC → **Advanced → Cookie proxy URL** → enter `https://YOUR-PROJECT.vercel.app/api` → **Test connection → Save**.
-
-**Keep it private (recommended):** in Vercel → *Settings → Environment Variables* add `PROXY_KEY` (a long secret) and use `https://YOUR-PROJECT.vercel.app/api?key=SECRET` in the app; optionally `ALLOWED_HOSTS` to lock it to your portal. Portal blocked in your country? Change the **Function Region** in Vercel → *Settings → Functions*.
-
-Full guide and options: see the [proxy repo's README](https://github.com/mejri02/lumora-stalker-proxy#readme).
 
 ---
 
